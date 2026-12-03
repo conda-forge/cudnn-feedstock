@@ -1,4 +1,4 @@
-{% set version = "9.28.1.4" %}
+{% set version = "9.29.0.40" %}
 {% set soname = version.split('.')[0] %}
 {% set majorminorpatch = '.'.join(version.split('.')[:3]) %}
 {% set platform = "linux-x86_64" %}  # [linux64]
@@ -14,20 +14,20 @@ package:
 
 source:
   - url: "https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/linux-x86_64/cudnn-linux-x86_64-{{ version }}_cuda12-archive.tar.xz"  # [linux and x86_64 and (cuda_compiler_version or "").startswith("12")]
-    sha256: "bcd9fdf9e80812e400954eb948b1b59f41ac8bd20fd990d9aa5ada32745e6253"  # [linux and x86_64 and (cuda_compiler_version or "").startswith("12")]
+    sha256: "d941ed10c4e61ad05e6d13d6047bb5bba5d2be0d2385acc38bf238ae870f3226"  # [linux and x86_64 and (cuda_compiler_version or "").startswith("12")]
   - url: "https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/linux-x86_64/cudnn-linux-x86_64-{{ version }}_cuda13-archive.tar.xz"  # [linux and x86_64 and (cuda_compiler_version or "").startswith("13")]
-    sha256: "324d85cd0f3415c28cf5b193584ea5a2903feb92ac77fb8995017fd3ecbb4283"  # [linux and x86_64 and (cuda_compiler_version or "").startswith("13")]
+    sha256: "2d3bd3b2a0eea4ac499f6c42004d14c38bb485bb771f7df1c445baf0352cb9c6"  # [linux and x86_64 and (cuda_compiler_version or "").startswith("13")]
   - url: "https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/linux-sbsa/cudnn-linux-sbsa-{{ version }}_cuda12-archive.tar.xz"  # [linux and aarch64 and (cuda_compiler_version or "").startswith("12") and arm_variant_type == "sbsa"]
-    sha256: "adfec8061883a6eae8245bbe78d44eda2613c4b51d267125721d8d53abff53da"  # [linux and aarch64 and (cuda_compiler_version or "").startswith("12") and arm_variant_type == "sbsa"]
+    sha256: "2f1c76f71cc8b161e1d4cc39aa50a191cdf07d666b154d330efeeb91631aa744"  # [linux and aarch64 and (cuda_compiler_version or "").startswith("12") and arm_variant_type == "sbsa"]
   - url: "https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/linux-sbsa/cudnn-linux-sbsa-{{ version }}_cuda13-archive.tar.xz"  # [linux and aarch64 and (cuda_compiler_version or "").startswith("13") and arm_variant_type == "sbsa"]
-    sha256: "f7fba7acb2c12e05ca926cf68999e723e1070ffb6785f30ac455c8ef8ec134b8"  # [linux and aarch64 and (cuda_compiler_version or "").startswith("13") and arm_variant_type == "sbsa"]
+    sha256: "1898267b3cd5e8349d2c6b078348c5eba8c99c1b954c14ac2abe2304bf038518"  # [linux and aarch64 and (cuda_compiler_version or "").startswith("13") and arm_variant_type == "sbsa"]
   - url: "https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/windows-x86_64/cudnn-windows-x86_64-{{ version }}_cuda12-archive.zip"  # [win and x86_64 and (cuda_compiler_version or "").startswith("12")]
-    sha256: "75bf8c4201adfe994213ac080b97ecba0e04ee86be10c1774982e837bee3ee8f"  # [win and x86_64 and (cuda_compiler_version or "").startswith("12")]
+    sha256: "f7329baaed1fcbd950ac3375574c0ce6c540d71abe7895073920a0517b6c7e2d"  # [win and x86_64 and (cuda_compiler_version or "").startswith("12")]
   - url: "https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/windows-x86_64/cudnn-windows-x86_64-{{ version }}_cuda13-archive.zip"  # [win and x86_64 and (cuda_compiler_version or "").startswith("13")]
-    sha256: "5963a8776803a2c3772a5b71ecbb27cba81977321612f5d794c0468af4e5e66b"  # [win and x86_64 and (cuda_compiler_version or "").startswith("13")]
+    sha256: "45ef0ef560be027d3d3febacf6c1025a055766ff029f585bdd80481ec6078e3a"  # [win and x86_64 and (cuda_compiler_version or "").startswith("13")]
   # NVIDIA does not publish a CUDA 12 redist archive for windows-arm64.
   - url: "https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/windows-arm64/cudnn-windows-arm64-{{ version }}_cuda13-archive.zip"  # [win and arm64 and (cuda_compiler_version or "").startswith("13")]
-    sha256: "319a867159cbf0fc831025917e7497a7df1320c2ffb113b70155b3c7e7de707d"  # [win and arm64 and (cuda_compiler_version or "").startswith("13")]
+    sha256: "3c69985c92964f292ea09d7850a521a2c4a655148a7372e55bd1fa63058324be"  # [win and arm64 and (cuda_compiler_version or "").startswith("13")]
 
 build:
   number: 0
